@@ -10,7 +10,7 @@
   --border:   #30363d;
   --text:     #e6edf3;
   --text2:    #8b949e;
-  --text3:    #484f58;
+  --text3:    #8b949e;
   --green:    #3fb950;
   --cyan:     #58a6ff;
   --purple:   #bc8cff;
@@ -235,9 +235,9 @@ body {
   transform: translateY(-2px);
 }
 .btn-primary {
-  background: var(--accent);
+  background: #238636;
   color: #fff;
-  border-color: var(--accent);
+  border-color: #238636;
 }
 .btn-primary:hover {
   opacity: 0.9;
