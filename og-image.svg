@@ -63,5 +63,5 @@
   <!-- Footer / Domain info -->
   <line x1="80" y1="490" x2="1120" y2="490" stroke="#30363d" stroke-width="1.5"/>
   <text x="80" y="540" fill="#8b949e" font-family="'JetBrains Mono', monospace" font-size="18">📍 Alexandria, Egypt</text>
-  <text x="1120" y="540" fill="#58a6ff" font-family="'JetBrains Mono', monospace" font-size="18" text-anchor="end">https://moussa-portfolio-nine.vercel.app</text>
+  <text x="1120" y="540" fill="#58a6ff" font-family="'JetBrains Mono', monospace" font-size="18" text-anchor="end">https://moussa-portfolio.vercel.app</text>
 </svg>
