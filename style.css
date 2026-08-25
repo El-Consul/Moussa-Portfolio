@@ -1,5 +1,5 @@
 /* Self-hosted variable fonts (latin) - loaded via <link rel=preload>, swap prevents FOIT */
-@font-face{font-family:'Syne';font-style:normal;font-weight:700 800;font-display:swap;src:url(/fonts/syne-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Syne Fallback';font-style:normal;font-weight:700 800;src:local('Arial Bold');size-adjust:107%;ascent-override:92%;}@font-face{font-family:'Syne';font-style:normal;font-weight:700 800;font-display:swap;src:url(/fonts/syne-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/jetbrains-mono-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 /* ── TOKENS ── */
@@ -101,7 +101,7 @@ body {
   justify-content: space-between;
 }
 .nav-logo {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Syne', 'Syne Fallback', sans-serif;
   font-size: 20px;
   font-weight: 800;
   color: var(--text);
@@ -198,7 +198,7 @@ body {
   object-fit: contain;
 }
 .hero-name {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Syne', 'Syne Fallback', sans-serif;
   font-size: 42px;
   font-weight: 800;
   color: var(--text);
@@ -272,7 +272,7 @@ body {
   padding: 0 20px 48px;
 }
 .section-title {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Syne', 'Syne Fallback', sans-serif;
   font-size: 22px;
   font-weight: 800;
   color: var(--text);
@@ -298,7 +298,7 @@ body {
   font-weight: 700;
   color: var(--text);
   margin: 24px 0 12px;
-  font-family: 'Syne', sans-serif;
+  font-family: 'Syne', 'Syne Fallback', sans-serif;
 }
 
 /* ── ABOUT SECTION ── */
@@ -477,7 +477,7 @@ body {
   margin-bottom: 4px;
 }
 .project-name {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Syne', 'Syne Fallback', sans-serif;
   font-size: 15px;
   font-weight: 700;
   color: var(--text);
@@ -543,7 +543,7 @@ body {
   margin-bottom: 2px;
 }
 .exp-role {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Syne', 'Syne Fallback', sans-serif;
   font-size: 15px;
   font-weight: 700;
   color: var(--text);
@@ -851,7 +851,7 @@ body {
   padding-bottom: 12px;
   border-bottom: 1px solid var(--border);
 }
-.case-title { font-size: 16px; font-weight: 700; color: var(--text); font-family: 'Syne', sans-serif; }
+.case-title { font-size: 16px; font-weight: 700; color: var(--text); font-family: 'Syne', 'Syne Fallback', sans-serif; }
 .case-company { font-size: 11px; color: var(--text2); }
 .case-content { display: grid; gap: 14px; }
 .case-section h4 { font-size: 13px; margin: 0 0 6px; color: var(--text); }
@@ -907,7 +907,7 @@ body {
   padding: 18px;
   margin-top: 16px;
 }
-.github-stats h3 { margin: 0 0 12px; font-size: 14px; color: var(--text); font-family: 'Syne', sans-serif; }
+.github-stats h3 { margin: 0 0 12px; font-size: 14px; color: var(--text); font-family: 'Syne', 'Syne Fallback', sans-serif; }
 .github-stats .stats-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
