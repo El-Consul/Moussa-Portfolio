@@ -19,6 +19,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Moussa Elessawy | Account Manager &amp; Automation Specialist</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { }
+    })();
+  </script>
   <meta name="description" content="Official portfolio of Moussa Elessawy – Account Manager and Automation Specialist in Alexandria, Egypt. Expert in n8n workflows, CRM, B2B sales &amp; APIs.">
   <meta name="keywords" content="Moussa Elessawy, موسى العيسوي, Account Manager, Automation Specialist, n8n Automation, n8n Workflows, B2B Sales, CRM Systems, Client Retention, API Integration, Webhooks, Alexandria Egypt, Cairo Egypt, Fullstack Developer, SaaS Sales, Lead Generation, Pipeline Management, Business Development, Customer Success, Health Tech Automation, Digital Transformation">
   <meta name="author" content="Moussa Elessawy">
@@ -158,7 +167,56 @@
       }
     ]
   }
-  </script>  <!-- Self-hosted fonts: preload (LCP-critical) -->
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://moussa-portfolio-nine.vercel.app/"},
+          {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://moussa-portfolio-nine.vercel.app/#projects"},
+          {"@type": "ListItem", "position": 3, "name": "Experience", "item": "https://moussa-portfolio-nine.vercel.app/#experience"},
+          {"@type": "ListItem", "position": 4, "name": "Contact", "item": "https://moussa-portfolio-nine.vercel.app/#contact"}
+        ]
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "n8n Automated Lead Ingestion & CRM Sync",
+        "description": "End-to-end webhook-driven n8n workflows ingesting inbound leads from multiple sources in real time, with automated enrichment, validation, deduplication and direct CRM routing. Slashed response time by 85%.",
+        "creator": {"@type": "Person", "name": "Moussa Elessawy", "url": "https://moussa-portfolio-nine.vercel.app/"},
+        "url": "https://moussa-portfolio-nine.vercel.app/#projects",
+        "keywords": "n8n, webhooks, CRM-sync, lead-routing"
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Healthcare Automated Ticket & SLA Routing",
+        "description": "Automated priority triage for medical partner requests and corporate health benefit queries with SLA-aware routing, escalation rules and automated status notifications.",
+        "creator": {"@type": "Person", "name": "Moussa Elessawy", "url": "https://moussa-portfolio-nine.vercel.app/"},
+        "url": "https://moussa-portfolio-nine.vercel.app/#projects",
+        "keywords": "n8n, SLA, healthcare, ticket-routing"
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Automated B2B Sales Pipeline & KPI Engine",
+        "description": "Multi-touch automated follow-up sequences across email and CRM touchpoints with a live KPI engine tracking pipeline velocity, conversion and rep performance.",
+        "creator": {"@type": "Person", "name": "Moussa Elessawy", "url": "https://moussa-portfolio-nine.vercel.app/"},
+        "url": "https://moussa-portfolio-nine.vercel.app/#projects",
+        "keywords": "B2B-sales, CRM, KPI, email-automation"
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Interactive Terminal CV & High-Performance Web App",
+        "description": "Lightweight, responsive developer terminal-themed portfolio and CV web app with zero external bundle bloat, scoring 95+ on Lighthouse performance.",
+        "creator": {"@type": "Person", "name": "Moussa Elessawy", "url": "https://moussa-portfolio-nine.vercel.app/"},
+        "url": "https://moussa-portfolio-nine.vercel.app/cv",
+        "keywords": "html, css, javascript, performance"
+      }
+    ]
+  }
+</script>
+  <!-- Self-hosted fonts: preload (LCP-critical) -->
   <link rel="preload" href="/fonts/syne-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- External Stylesheet -->

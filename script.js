@@ -56,12 +56,15 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 // ── THEME TOGGLE WITH GA4 TRACKING ──
+// Initial theme comes from inline <head> script (localStorage -> prefers-color-scheme -> dark)
 const btn = document.getElementById('toggle');
-let dark = true;
+let dark = document.documentElement.getAttribute('data-theme') !== 'light';
+btn.textContent = dark ? '🌙' : '☀️';
 btn.addEventListener('click', () => {
   dark = !dark;
   const mode = dark ? 'dark' : 'light';
   document.documentElement.setAttribute('data-theme', mode);
+  try { localStorage.setItem('theme', mode); } catch (e) { }
   btn.textContent = dark ? '🌙' : '☀️';
   if (typeof gtag === 'function') {
     gtag('event', 'theme_change', { 'theme': mode });
