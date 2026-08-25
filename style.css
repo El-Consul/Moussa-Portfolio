@@ -830,3 +830,171 @@ body {
   * { animation: none !important; opacity: 1 !important; transform: none !important; }
   body { background: white; }
 }
+
+/* ── CASE STUDIES ── */
+.case-study {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: border-color .2s;
+}
+.case-study:hover { border-color: var(--accent); }
+.case-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.case-title { font-size: 16px; font-weight: 700; color: var(--text); font-family: 'Syne', sans-serif; }
+.case-company { font-size: 11px; color: var(--text2); }
+.case-content { display: grid; gap: 14px; }
+.case-section h4 { font-size: 13px; margin: 0 0 6px; color: var(--text); }
+.case-section p { margin: 0; font-size: 12.5px; color: var(--text2); }
+.case-results h4 { font-size: 13px; margin: 0 0 8px; color: var(--text); }
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.result-card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.result-metric { font-size: 20px; font-weight: 800; color: var(--green); font-family: 'JetBrains Mono', monospace; }
+.result-label { font-size: 10px; color: var(--text2); text-transform: uppercase; letter-spacing: .04em; }
+.tools-list { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* ── TESTIMONIALS ── */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.testimonial-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color .2s, transform .2s;
+}
+.testimonial-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.testimonial-stars { font-size: 12px; letter-spacing: 2px; }
+.testimonial-text { margin: 0; font-size: 12.5px; color: var(--text2); line-height: 1.7; flex: 1; }
+.testimonial-author { display: flex; flex-direction: column; gap: 2px; padding-top: 10px; border-top: 1px solid var(--border); }
+.author-name { font-size: 12px; font-weight: 700; color: var(--text); }
+.author-title { font-size: 10.5px; color: var(--text3); }
+
+/* ── GITHUB STATS WIDGET ── */
+.github-stats {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 16px;
+}
+.github-stats h3 { margin: 0 0 12px; font-size: 14px; color: var(--text); font-family: 'Syne', sans-serif; }
+.github-stats .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.stat-item {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.stat-label { font-size: 9.5px; color: var(--text3); text-transform: uppercase; letter-spacing: .05em; }
+.stat-value { font-size: 18px; font-weight: 800; color: var(--green); font-family: 'JetBrains Mono', monospace; }
+.github-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--cyan);
+  text-decoration: none;
+}
+.github-link:hover { text-decoration: underline; }
+
+/* ── ROI CALCULATOR ── */
+.roi-intro { font-size: 12.5px; color: var(--text2); margin: -6px 0 16px; }
+.roi-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.roi-form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.form-group label { display: block; font-size: 10.5px; color: var(--text3); margin-bottom: 6px; text-transform: uppercase; letter-spacing: .04em; }
+.input-wrap { display: flex; align-items: center; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.input-wrap:focus-within { border-color: var(--accent); }
+.input-wrap .currency { padding: 0 4px 0 10px; color: var(--text2); font-size: 12px; }
+.input-wrap input {
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 9px 8px;
+}
+.input-wrap .unit { padding: 0 10px 0 4px; font-size: 10px; color: var(--text3); white-space: nowrap; }
+.roi-results {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.result-item {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: center;
+}
+.result-item .result-label { font-size: 9.5px; color: var(--text3); text-transform: uppercase; letter-spacing: .05em; }
+.result-item .result-value { font-size: 20px; font-weight: 800; color: var(--text); font-family: 'JetBrains Mono', monospace; }
+.result-item.highlight { background: var(--surface2); border-color: var(--accent); }
+.result-item.highlight .result-value { color: var(--green); font-size: 24px; }
+.roi-note { margin: 14px 0 0; font-size: 10px; color: var(--text3); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .roi-form { grid-template-columns: repeat(2, 1fr); }
+  .roi-results { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .results-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .github-stats .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .roi-form { grid-template-columns: 1fr; }
+  .roi-results { grid-template-columns: 1fr; }
+  .case-study { padding: 16px; }
+}
